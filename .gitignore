@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+venv*/
+env/
+ENV/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment and local configuration
+.env
+.env.*
+*.local
+
+# Generated application files
+output.jpg
+test_video.mp4
+efficientnet_debug.pth
+fastervit_debug.pth
+efficientformer_debug.pth
+
+# Training and runtime output
+runs/
+logs/
+wandb/
+*.log

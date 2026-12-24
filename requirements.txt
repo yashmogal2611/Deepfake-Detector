@@ -1,0 +1,9 @@
+transformers
+torch
+torchvision
+pillow
+gradio
+hf_xet
+timm
+opencv-python-headless
+facenet-pytorch
